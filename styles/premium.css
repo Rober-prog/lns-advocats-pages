@@ -19,10 +19,10 @@
 .hero-signature small{font-size:.875rem;color:#c5bec1}
 .hero-phone{color:var(--paper);font-size:.875rem;min-height:32px}
 .hero-phone .icon{color:#d2c2aa}
-.hero-art.justice-hero{width:100%;max-width:none;min-height:100%;margin:0;align-items:stretch;background:var(--paper);border-radius:0}
+.hero-art.justice-hero{width:100%;max-width:none;min-height:100%;margin:0;align-items:stretch;background:transparent;border-radius:0}
 .justice-art{display:flex;flex-direction:column;justify-content:center;padding:35px 0 45px;position:relative}
-.justice-art img{width:100%;height:auto;aspect-ratio:16/19;object-fit:contain;max-height:720px}
-.justice-art figcaption{font-size:.875rem;margin:0 32px 0 64px;text-align:right;max-width:34ch;align-self:flex-end;color:#62626b}
+.justice-art img{width:100%;height:auto;aspect-ratio:32/35;object-fit:contain;max-height:700px}
+.justice-art figcaption{font-size:.875rem;margin:0 32px 0 64px;text-align:right;max-width:34ch;align-self:flex-end;color:#c5bec1}
 .credentials{background:var(--paper);border-block:0;border-bottom:1px solid var(--line)}
 .credentials-inner{min-height:80px}
 .credentials span{font-size:.875rem;color:var(--muted)}
