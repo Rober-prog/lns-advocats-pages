@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" fill="none" xml:lang="es">
+<title>Plano de principios</title><desc>Plano técnico conceptual de una balanza. El rigor forma el eje, el asesoramiento es el punto de apoyo, la claridad y el equilibrio sostienen los platos y la confianza es su fundamento.</desc>
+<defs>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#b6b0a5" stroke-opacity=".2" stroke-width=".65"/></pattern>
+ <pattern id="major-grid" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#grid)"/><path d="M120 0H0V120" stroke="#b6b0a5" stroke-opacity=".24" stroke-width=".8"/></pattern>
+ <clipPath id="base"><path d="M264 504h112v22H264z"/></clipPath>
+</defs>
+<rect width="640" height="760" fill="#f5f3ef"/>
+<rect x="24" y="24" width="592" height="712" fill="url(#major-grid)" stroke="#bab2a6" stroke-width=".8"/>
+<g stroke="#8a7961" stroke-width="1"><path d="M14 24h20m-10-10v20M606 24h20m-10-10v20M14 736h20m-10-10v20M606 736h20m-10-10v20"/></g>
+<g font-family="'Courier New',monospace" fill="#6b6257" font-size="14" letter-spacing="1.6"><text x="44" y="55">LNS ADVOCATS</text><text x="596" y="55" text-anchor="end">ALZADO / A—A</text></g>
+<path d="M44 76h552" stroke="#bab2a6" stroke-width=".8"/>
+<text x="44" y="103" font-family="'Courier New',monospace" font-size="15" letter-spacing="2" fill="#6b6257">ESTUDIO DE UNA DEFENSA</text>
+
+<!-- Reference circle, centre lines, orthogonal projections and dimension ticks. -->
+<g stroke="#9b9387" stroke-width=".8" fill="none">
+ <circle cx="320" cy="352" r="181" stroke-dasharray="3 7" opacity=".55"/>
+ <path d="M320 168v399M114 272h412" stroke-dasharray="13 5 2 5"/>
+ <path d="M178 285v319M462 285v319" stroke-dasharray="4 6" opacity=".45"/>
+ <path d="M158 247v222m-7-209h14m-14 195h14M177 557h286m-280-7-10 14m284-14 10 14"/>
+</g>
+<g font-family="'Courier New',monospace" font-size="13" letter-spacing="2" fill="#6b6257"><text x="144" y="374" transform="rotate(-90 144 374)">CRITERIO</text><text x="320" y="578" text-anchor="middle">FUNDAMENTO</text></g>
+
+<!-- Main elevation. Paired contours and section hatching retain the language of a drawing. -->
+<g stroke="#34343e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M312 496V233l8-18 8 18v263Z" fill="#e6e1d8"/>
+ <path d="M320 233v263" stroke-width=".7"/>
+ <path d="m178 267 142-17 142 17v12l-142-17-142 17Z" fill="#f5f3ef"/>
+ <path d="m178 267 142-10 142 10" stroke-width=".6"/>
+ <circle cx="320" cy="258" r="12" fill="#f5f3ef"/>
+ <circle cx="320" cy="258" r="4" stroke="#8a7961" stroke-width="1"/>
+ <path d="m200 277-43 126m43-126 43 126m197-126-43 126m43-126 43 126" stroke-width="1"/>
+ <path d="M150 403h100c-6 28-28 43-50 43s-44-15-50-43Zm240 0h100c-6 28-28 43-50 43s-44-15-50-43Z" fill="#f5f3ef"/>
+ <path d="M158 410h84m-79 7h74m-68 7h62m-53 7h44m176-21h84m-79 7h74m-68 7h62m-53 7h44" stroke="#8a7961" stroke-width=".65"/>
+ <ellipse cx="200" cy="403" rx="50" ry="6" fill="#f5f3ef"/>
+ <ellipse cx="440" cy="403" rx="50" ry="6" fill="#f5f3ef"/>
+ <path d="M286 496h68l22 8H264Zm-22 8h112v22H264Z" fill="#e6e1d8"/>
+ <path d="M248 531h144" stroke-width=".8"/>
+</g>
+<g clip-path="url(#base)" stroke="#8a7961" stroke-width=".6" opacity=".8"><path d="m277 507-16 16"/><path d="m284 507-16 16"/><path d="m291 507-16 16"/><path d="m298 507-16 16"/><path d="m305 507-16 16"/><path d="m312 507-16 16"/><path d="m319 507-16 16"/><path d="m326 507-16 16"/><path d="m333 507-16 16"/><path d="m340 507-16 16"/><path d="m347 507-16 16"/><path d="m354 507-16 16"/><path d="m361 507-16 16"/></g>
+
+<!-- Five material callouts, deliberately spacious and legible at mobile width. -->
+<g stroke="#8a7961" stroke-width="1" fill="none"><path d="M44 183h142l126 50M368 183h228m-144 0-122 65M44 470h88l37-42M410 470h186m-116 0-16-43M44 613h165l78-96"/></g>
+<g fill="#f5f3ef" stroke="#8a7961" stroke-width="1"><circle cx="312" cy="233" r="3"/><circle cx="330" cy="248" r="3"/><circle cx="169" cy="428" r="3"/><circle cx="464" cy="427" r="3"/><circle cx="287" cy="517" r="3"/></g>
+<g font-family="'Courier New',monospace" fill="#34343e" font-size="28" letter-spacing="-.9"><text x="44" y="172">Rigor</text><text x="368" y="172">Asesoramiento</text><text x="44" y="501">Claridad</text><text x="410" y="501">Equilibrio</text><text x="44" y="605">Confianza</text></g>
+
+<!-- Small plan projection; the sheet footer reads like a conceptual materials schedule. -->
+<g stroke="#8a7961" stroke-width=".8"><path d="M399 608h178m-89-26v51" stroke-dasharray="9 4 2 4"/><ellipse cx="488" cy="608" rx="66" ry="12"/><rect x="475" y="598" width="26" height="20" fill="#f5f3ef"/></g>
+<text x="488" y="655" text-anchor="middle" font-family="'Courier New',monospace" font-size="13" letter-spacing="2" fill="#6b6257">PLANTA</text>
+<path d="M24 682h592M173 682v54" stroke="#bab2a6" stroke-width=".8"/>
+<text x="44" y="712" font-family="'Courier New',monospace" font-size="14" letter-spacing="1.5" fill="#6b6257">MATERIALES</text>
+<text x="193" y="712" font-family="'Courier New',monospace" font-size="15" letter-spacing="-.5" fill="#34343e">Los materiales de una buena defensa.</text>
+</svg>

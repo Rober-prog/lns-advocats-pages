@@ -1,31 +1,53 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="640" height="720" viewBox="0 0 640 720" fill="none">
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="760" viewBox="0 0 640 760" fill="none" xml:lang="ca">
+<title>Plànol de principis</title><desc>Plànol tècnic conceptual d’una balança. El rigor forma l’eix, l’assessorament és el punt de suport, la claredat i l’equilibri sostenen els plats i la confiança n’és el fonament.</desc>
 <defs>
- <linearGradient id="bronze" x1="160" y1="180" x2="486" y2="480" gradientUnits="userSpaceOnUse"><stop stop-color="#e1d3bb"/><stop offset=".3" stop-color="#ac916b"/><stop offset=".58" stop-color="#d7c3a2"/><stop offset="1" stop-color="#837057"/></linearGradient>
- <linearGradient id="stone" x1="210" y1="220" x2="450" y2="560" gradientUnits="userSpaceOnUse"><stop stop-color="#4a4b52"/><stop offset=".4" stop-color="#24252f"/><stop offset="1" stop-color="#15151f"/></linearGradient>
- <linearGradient id="edge" x1="190" y1="100" x2="490" y2="600" gradientUnits="userSpaceOnUse"><stop stop-color="#ece1ce"/><stop offset="1" stop-color="#8d765a"/></linearGradient>
- <radialGradient id="shadow"><stop stop-color="#15151f" stop-opacity=".16"/><stop offset="1" stop-color="#15151f" stop-opacity="0"/></radialGradient>
+ <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" stroke="#b6b0a5" stroke-opacity=".2" stroke-width=".65"/></pattern>
+ <pattern id="major-grid" width="120" height="120" patternUnits="userSpaceOnUse"><rect width="120" height="120" fill="url(#grid)"/><path d="M120 0H0V120" stroke="#b6b0a5" stroke-opacity=".24" stroke-width=".8"/></pattern>
+ <clipPath id="base"><path d="M264 504h112v22H264z"/></clipPath>
 </defs>
-<ellipse cx="321" cy="604" rx="235" ry="44" fill="url(#shadow)"/>
-<g stroke="#b19b7d" stroke-width=".7"><ellipse cx="319" cy="333" rx="253" ry="266" transform="rotate(-22 319 333)" opacity=".35"/><ellipse cx="319" cy="333" rx="266" ry="279" transform="rotate(-22 319 333)" opacity=".18"/><path d="M62 567 565 129M62 335h516M319 43v597" opacity=".19"/></g>
-<g stroke="#b19b7d" stroke-width=".8" opacity=".6"><path d="M55 335h14m-7-7v14M563 335h14m-7-7v14M319 49v14m-7-7h14"/></g>
-<path d="m121 574 236-43 169 53-237 49Z" fill="#d9d3c8"/>
-<path d="m121 574 168 39 237-49v20l-237 49-168-39Z" fill="#c6bcae"/>
-<path d="m121 574 168 39 237-49" stroke="#f5f3ef" stroke-width="1.2"/>
-<path d="M147 531V292C147 100 455 100 455 292v198l35-24V269C490 68 182 68 182 269v238Z" fill="url(#bronze)"/>
-<path d="M147 531V292C147 100 455 100 455 292v198l-48 21V296C407 166 195 166 195 296v255Z" fill="url(#stone)"/>
-<path d="m455 490 35-24V269C490 68 182 68 182 269v238l-35 24V292C147 100 455 100 455 292Z" stroke="url(#edge)" stroke-width="1.2"/>
-<g stroke="#d5c3a6" stroke-width=".65" opacity=".26"><path d="M147 531V292C147 95 455 95 455 292V490"/><path d="M150.1 531V292.2C150.1 97.9 453.9 97.9 453.9 292.2V490"/><path d="M153.2 531V292.4C153.2 100.8 452.8 100.8 452.8 292.4V490"/><path d="M156.3 531V292.6C156.3 103.7 451.7 103.7 451.7 292.6V490"/><path d="M159.4 531V292.8C159.4 106.6 450.6 106.6 450.6 292.8V490"/><path d="M162.5 531V293C162.5 109.5 449.5 109.5 449.5 293V490"/><path d="M165.6 531V293.2C165.6 112.4 448.4 112.4 448.4 293.2V490"/><path d="M168.7 531V293.4C168.7 115.3 447.3 115.3 447.3 293.4V490"/><path d="M171.8 531V293.6C171.8 118.2 446.2 118.2 446.2 293.6V490"/><path d="M174.9 531V293.8C174.9 121.1 445.1 121.1 445.1 293.8V490"/><path d="M178 531V294C178 124 444 124 444 294V490"/><path d="M181.1 531V294.2C181.1 126.9 442.9 126.9 442.9 294.2V490"/><path d="M184.2 531V294.4C184.2 129.8 441.8 129.8 441.8 294.4V490"/><path d="M187.3 531V294.6C187.3 132.7 440.7 132.7 440.7 294.6V490"/><path d="M190.4 531V294.8C190.4 135.6 439.6 135.6 439.6 294.8V490"/><path d="M193.5 531V295C193.5 138.5 438.5 138.5 438.5 295V490"/><path d="M196.6 531V295.2C196.6 141.4 437.4 141.4 437.4 295.2V490"/><path d="M199.7 531V295.4C199.7 144.3 436.3 144.3 436.3 295.4V490"/></g>
-<path d="M195 551V296C195 166 407 166 407 296v215" stroke="#ebdfca" stroke-opacity=".65" stroke-width="1.1"/>
-<path d="m286 569 31-20V310l-31 13Z" fill="#a58d6f"/>
-<path d="m317 549 25 8V316l-25-6Z" fill="#d0b998"/>
-<path d="m218 347 165-35 61 19-165 37Z" fill="url(#bronze)"/>
-<path d="m218 347 61 21v11l-61-21Z" fill="#857159"/>
-<path d="m279 368 165-37v11l-165 37Z" fill="#bda580"/>
-<path d="m218 347 61 21 165-37" stroke="#eee3d1" stroke-width="1"/>
-<path d="m206 451 174-37 72 22-174 38Z" fill="url(#stone)"/>
-<path d="m206 451 72 23v12l-72-23Z" fill="#20212a"/>
-<path d="m278 474 174-38v12l-174 38Z" fill="#44454b"/>
-<path d="m206 451 72 23 174-38" stroke="#b19b7d" stroke-opacity=".7" stroke-width=".8"/>
-<g stroke="#b19b7d" stroke-width=".75" opacity=".65"><path d="M246 344v75m170-94v72"/><ellipse cx="246" cy="424" rx="9" ry="4"/><ellipse cx="416" cy="402" rx="9" ry="4"/></g>
-<path d="M108 583c112 59 326 50 444-10" stroke="#8d7b64" stroke-width=".7" opacity=".5"/>
+<rect width="640" height="760" fill="#f5f3ef"/>
+<rect x="24" y="24" width="592" height="712" fill="url(#major-grid)" stroke="#bab2a6" stroke-width=".8"/>
+<g stroke="#8a7961" stroke-width="1"><path d="M14 24h20m-10-10v20M606 24h20m-10-10v20M14 736h20m-10-10v20M606 736h20m-10-10v20"/></g>
+<g font-family="'Courier New',monospace" fill="#6b6257" font-size="14" letter-spacing="1.6"><text x="44" y="55">LNS ADVOCATS</text><text x="596" y="55" text-anchor="end">ALÇAT / A—A</text></g>
+<path d="M44 76h552" stroke="#bab2a6" stroke-width=".8"/>
+<text x="44" y="103" font-family="'Courier New',monospace" font-size="15" letter-spacing="2" fill="#6b6257">ESTUDI D’UNA DEFENSA</text>
+
+<!-- Reference circle, centre lines, orthogonal projections and dimension ticks. -->
+<g stroke="#9b9387" stroke-width=".8" fill="none">
+ <circle cx="320" cy="352" r="181" stroke-dasharray="3 7" opacity=".55"/>
+ <path d="M320 168v399M114 272h412" stroke-dasharray="13 5 2 5"/>
+ <path d="M178 285v319M462 285v319" stroke-dasharray="4 6" opacity=".45"/>
+ <path d="M158 247v222m-7-209h14m-14 195h14M177 557h286m-280-7-10 14m284-14 10 14"/>
+</g>
+<g font-family="'Courier New',monospace" font-size="13" letter-spacing="2" fill="#6b6257"><text x="144" y="374" transform="rotate(-90 144 374)">CRITERI</text><text x="320" y="578" text-anchor="middle">FONAMENT</text></g>
+
+<!-- Main elevation. Paired contours and section hatching retain the language of a drawing. -->
+<g stroke="#34343e" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round">
+ <path d="M312 496V233l8-18 8 18v263Z" fill="#e6e1d8"/>
+ <path d="M320 233v263" stroke-width=".7"/>
+ <path d="m178 267 142-17 142 17v12l-142-17-142 17Z" fill="#f5f3ef"/>
+ <path d="m178 267 142-10 142 10" stroke-width=".6"/>
+ <circle cx="320" cy="258" r="12" fill="#f5f3ef"/>
+ <circle cx="320" cy="258" r="4" stroke="#8a7961" stroke-width="1"/>
+ <path d="m200 277-43 126m43-126 43 126m197-126-43 126m43-126 43 126" stroke-width="1"/>
+ <path d="M150 403h100c-6 28-28 43-50 43s-44-15-50-43Zm240 0h100c-6 28-28 43-50 43s-44-15-50-43Z" fill="#f5f3ef"/>
+ <path d="M158 410h84m-79 7h74m-68 7h62m-53 7h44m176-21h84m-79 7h74m-68 7h62m-53 7h44" stroke="#8a7961" stroke-width=".65"/>
+ <ellipse cx="200" cy="403" rx="50" ry="6" fill="#f5f3ef"/>
+ <ellipse cx="440" cy="403" rx="50" ry="6" fill="#f5f3ef"/>
+ <path d="M286 496h68l22 8H264Zm-22 8h112v22H264Z" fill="#e6e1d8"/>
+ <path d="M248 531h144" stroke-width=".8"/>
+</g>
+<g clip-path="url(#base)" stroke="#8a7961" stroke-width=".6" opacity=".8"><path d="m277 507-16 16"/><path d="m284 507-16 16"/><path d="m291 507-16 16"/><path d="m298 507-16 16"/><path d="m305 507-16 16"/><path d="m312 507-16 16"/><path d="m319 507-16 16"/><path d="m326 507-16 16"/><path d="m333 507-16 16"/><path d="m340 507-16 16"/><path d="m347 507-16 16"/><path d="m354 507-16 16"/><path d="m361 507-16 16"/></g>
+
+<!-- Five material callouts, deliberately spacious and legible at mobile width. -->
+<g stroke="#8a7961" stroke-width="1" fill="none"><path d="M44 183h142l126 50M368 183h228m-144 0-122 65M44 470h88l37-42M410 470h186m-116 0-16-43M44 613h165l78-96"/></g>
+<g fill="#f5f3ef" stroke="#8a7961" stroke-width="1"><circle cx="312" cy="233" r="3"/><circle cx="330" cy="248" r="3"/><circle cx="169" cy="428" r="3"/><circle cx="464" cy="427" r="3"/><circle cx="287" cy="517" r="3"/></g>
+<g font-family="'Courier New',monospace" fill="#34343e" font-size="28" letter-spacing="-.9"><text x="44" y="172">Rigor</text><text x="368" y="172">Assessorament</text><text x="44" y="501">Claredat</text><text x="410" y="501">Equilibri</text><text x="44" y="605">Confiança</text></g>
+
+<!-- Small plan projection; the sheet footer reads like a conceptual materials schedule. -->
+<g stroke="#8a7961" stroke-width=".8"><path d="M399 608h178m-89-26v51" stroke-dasharray="9 4 2 4"/><ellipse cx="488" cy="608" rx="66" ry="12"/><rect x="475" y="598" width="26" height="20" fill="#f5f3ef"/></g>
+<text x="488" y="655" text-anchor="middle" font-family="'Courier New',monospace" font-size="13" letter-spacing="2" fill="#6b6257">PLANTA</text>
+<path d="M24 682h592M173 682v54" stroke="#bab2a6" stroke-width=".8"/>
+<text x="44" y="712" font-family="'Courier New',monospace" font-size="14" letter-spacing="1.5" fill="#6b6257">MATERIALS</text>
+<text x="193" y="712" font-family="'Courier New',monospace" font-size="15" letter-spacing="-.5" fill="#34343e">Els materials d’una bona defensa.</text>
 </svg>
